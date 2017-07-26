@@ -15,5 +15,6 @@ Attributes:
 * `speed` - time to change effect the slide
 
 
-`class="itk-slider"` and `data` attributes are required.
-Attributs: `width`, `height`, `time`, `speed` are optional.
+Attributes: `class="itk-slider"` and `data` are required.
+
+Attributes: `width`, `height`, `time`, `speed` are optional.
